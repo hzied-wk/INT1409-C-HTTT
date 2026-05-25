@@ -1,0 +1,105 @@
+Khái quát Địa lý và Lịch sử Khám phá Trái Đất
+
+Trái Đất, hành tinh thứ ba trong Hệ Mặt Trời, có tổng diện tích bề mặt khoảng 510 triệu km vuông. Cấu trúc bề mặt này không đồng đều, trong đó các đại dương bao phủ tới 71% diện tích (chủ yếu là nước mặn), và chỉ 29% còn lại là phần đất liền bao gồm các lục địa và hải đảo. Thái Bình Dương là đại dương lớn nhất và sâu nhất, chiếm khoảng 46% tổng diện tích mặt nước của Trái Đất.
+
+Phần đất liền được chia thành bảy châu lục chính: châu Á, châu Phi, Bắc Mỹ, Nam Mỹ, Nam Cực, châu Âu và châu Úc. Trong đó, châu Á là lục địa lớn nhất cả về diện tích lẫn dân số. Quá trình đo đạc địa lý đã xác định được những điểm cực trị ấn tượng của hành tinh: đỉnh Everest nằm trên dãy Himalaya là điểm cao nhất thế giới với độ cao 8.848 mét so với mực nước biển. Ngược lại, rãnh Mariana ở Thái Bình Dương chứa điểm sâu nhất từng được biết đến, gọi là Vực thẳm Challenger, với độ sâu xấp xỉ 10.994 mét.
+
+Trong lịch sử nhân loại, "Kỷ nguyên Khám phá" kéo dài từ thế kỷ 15 đến thế kỷ 17 đã đánh dấu những bước ngoặt vĩ đại. Năm 1492, nhà thám hiểm Christopher Columbus vượt Đại Tây Dương và phát hiện ra châu Mỹ, mở ra kỷ nguyên giao thương giữa Tân Thế giới và Cựu Thế giới. Tiếp đó, từ năm 1519 đến năm 1522, đoàn thám hiểm do Ferdinand Magellan dẫn đầu đã thực hiện thành công chuyến đi vòng quanh thế giới đầu tiên bằng đường biển, cung cấp bằng chứng thực nghiệm rõ ràng nhất cho thấy Trái Đất có hình cầu.
+
+Đến thế kỷ 20, hành trình khám phá của con người đã vượt ra ngoài không gian. Điển hình là vào năm 1969, sứ mệnh không gian Apollo 11 của cơ quan NASA đã đưa con người lần đầu tiên đặt chân lên Mặt Trăng.
+
+PS D:\ChuyenDeHTTT\ViT5\demo_mcq> streamlit run app.py
+
+  You can now view your Streamlit app in your browser.
+
+  Local URL: http://localhost:8501
+  Network URL: http://192.168.36.102:8501
+
+[Generator] Đang load model 'shnl/vit5-vinewsqa-qg-ae' (lần đầu ~1–3 phút)…
+[Generator] Model sẵn sàng trên 'cpu' (multitask QG+AE).
+[Distractor] Backend: groq / model: llama-3.3-70b-versatile
+[AE] Trích xuất đáp án từ 1641 ky tự (12 câu)...
+[AE] + '510 triệu'
+[AE] + '510 triệu km'
+[AE] + '71%'
+[AE] + '29%'
+[AE] + '46%'
+[AE] + 'khoảng 46%'
+[AE] + 'bảy châu lục'
+[AE] + '7 châu lục'
+[AE] + 'châu Á'
+[AE] drop 'Châu Á' (not in ctx or dup)
+[AE] + 'đỉnh Everest nằm trên dãy Himalaya'
+[AE] + 'đỉnh Everest nằm ở dãy Himalaya'
+[AE] + 'Vực thẳm Challenger'
+[AE] drop 'vực thẳm Challenger' (not in ctx or dup)
+[AE] + 'kéo dài từ thế kỷ 15 đến thế kỷ 17'
+[AE] + '15 đến thế kỷ 17'
+[AE] + 'Đại Tây Dương'
+[AE] + 'vượt Đại Tây Dương'
+[AE] + 'chuyến đi vòng quanh thế giới đầu tiên'
+[AE] + 'chuyến đi vòng quanh thế giới'
+[AE] + 'thế kỷ 20'
+[AE] drop 'Thế kỷ 20' (not in ctx or dup)
+[AE] + 'Apollo 11'
+[AE] + 'Apollo 11 của cơ quan NASA'
+[AE] -> 21 đáp án: ['510 triệu', '510 triệu km', '71%', '29%', '46%', 'khoảng 46%', 'bảy châu lục', '7 châu lục', 'châu Á', 'đỉnh Everest nằm trên dãy Himalaya', 'đỉnh Everest nằm ở dãy Himalaya', 'Vực thẳm Challenger', 'kéo dài từ thế kỷ 15 đến thế kỷ 17', '15 đến thế kỷ 17', 'Đại Tây Dương', 'vượt Đại Tây Dương', 'chuyến đi vòng quanh thế giới đầu tiên', 'chuyến đi vòng quanh thế giới', 'thế kỷ 20', 'Apollo 11', 'Apollo 11 của cơ quan NASA']
+[QG] Sinh câu hỏi cho answer: '510 triệu'
+[QG] -> Q: Diện tích bề mặt của Trái Đất là bao nhiêu?
+[QG] Sinh câu hỏi cho answer: '510 triệu km'
+[QG] -> Skip (trùng): Diện tích bề mặt của Trái Đất là bao nhiêu?
+[QG] Sinh câu hỏi cho answer: '71%'
+[QG] -> Q: Các đại dương bao phủ tới bao nhiêu diện tích?
+[QG] Sinh câu hỏi cho answer: '29%'
+[QG] -> Q: Phần đất liền bao gồm bao nhiêu phần trăm?
+[QG] Sinh câu hỏi cho answer: '46%'
+[QG] -> Q: Thái Bình Dương có diện tích như thế nào trong tổng diện tích mặt nước?
+[QG] Sinh câu hỏi cho answer: 'khoảng 46%'
+[QG] -> Skip (trùng): Thái Bình Dương có diện tích như thế nào trong tổng diện tích mặt nước?
+[QG] Sinh câu hỏi cho answer: 'bảy châu lục'
+[QG] -> Q: Phần đất liền được chia làm hai thứ gì?
+[QG] Sinh câu hỏi cho answer: '7 châu lục'
+[QG] -> Q: Có bao nhiêu châu lục được đưa đến để đặt chân lên Mặt Trăng?
+[QG] Sinh câu hỏi cho answer: 'châu Á'
+[QG] -> Q: Quốc gia nào được chia làm hai châu lục chính?
+[Generator] Tổng: 7 cặp Q-A
+[Distractor] Q: Diện tích bề mặt của Trái Đất là bao nhiêu? | A: 510 triệu
+[Distractor] -> ['610 triệu', '410 triệu', '710 triệu']
+[Distractor] Q: Các đại dương bao phủ tới bao nhiêu diện tích? | A: 71%
+[Distractor] -> ['51%', '29%', '46%']
+[Distractor] Q: Phần đất liền bao gồm bao nhiêu phần trăm? | A: 29%
+[Distractor] -> ['41%', '51%', '61%']
+[Distractor] Q: Thái Bình Dương có diện tích như thế nào trong tổng diện tíc | A: 46%
+[Distractor] -> ['32%', '51%', '67%']
+[Distractor] Q: Phần đất liền được chia làm hai thứ gì? | A: bảy châu lục
+[Distractor] -> ['năm đại dương', 'chín vùng thời tiết', 'tám vành đai khí hậu']
+
+Câu 1. Diện tích bề mặt của Trái Đất là bao nhiêu?
+   A. 710 triệu
+   B. 610 triệu
+   C. 410 triệu
+   D. 510 triệu
+
+Câu 2. Các đại dương bao phủ tới bao nhiêu diện tích?
+A. 71%
+B. 51%
+C. 29%
+D. 46%
+
+Câu 3. Phần đất liền bao gồm bao nhiêu phần trăm?
+A. 41%
+B. 61%
+C. 29%
+D. 51%
+
+Câu 4. Thái Bình Dương có diện tích như thế nào trong tổng diện tích mặt nước?
+A. 46%
+B. 51%
+C. 32%
+D. 67%
+
+Câu 5. Phần đất liền được chia làm hai thứ gì?
+A. chín vùng thời tiết
+B. bảy châu lục
+C. năm đại dương
+D. tám vành đai khí hậu
